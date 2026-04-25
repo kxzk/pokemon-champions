@@ -1,0 +1,139 @@
+key,name,category,effect,location,vp
+aspear-berry,Aspear Berry,berries,Allows Pokemon to thaw after being frozen,Shop,400
+babiri-berry,Babiri Berry,berries,Weakens supereffective Steel-type move damage,Shop,400
+charti-berry,Charti Berry,berries,Weakens supereffective Rock-type move damage,Shop,400
+cheri-berry,Cheri Berry,berries,Allows Pokemon to free itself from paralysis,Shop,400
+chesto-berry,Chesto Berry,berries,Allows Pokemon to shake off drowsiness,Shop,400
+chilan-berry,Chilan Berry,berries,Weakens Normal-type move damage,Shop,400
+chople-berry,Chople Berry,berries,Weakens supereffective Fighting-type damage,Shop,400
+coba-berry,Coba Berry,berries,Weakens supereffective Flying-type damage,Shop,400
+colbur-berry,Colbur Berry,berries,Weakens supereffective Dark-type move damage,Shop,400
+haban-berry,Haban Berry,berries,Weakens supereffective Dragon-type damage,Shop,400
+kasib-berry,Kasib Berry,berries,Weakens supereffective Ghost-type move damage,Shop,400
+kebia-berry,Kebia Berry,berries,Weakens supereffective Poison-type damage,Shop,400
+leppa-berry,Leppa Berry,berries,Restores 10 PP to a move,Shop,400
+lum-berry,Lum Berry,berries,Cures any status condition Pokemon has,Beginning,
+occa-berry,Occa Berry,berries,Weakens supereffective Fire-type move damage,Shop,400
+oran-berry,Oran Berry,berries,Restores 10 HP to itself,Shop,400
+passho-berry,Passho Berry,berries,Weakens supereffective Water-type damage,Shop,400
+payapa-berry,Payapa Berry,berries,Weakens supereffective Psychic-type damage,Shop,400
+pecha-berry,Pecha Berry,berries,Lifts effects of being poisoned,Shop,400
+persim-berry,Persim Berry,berries,Allows Pokemon to cure itself of confusion,Shop,400
+rawst-berry,Rawst Berry,berries,Allows Pokemon to cure itself of a burn,Shop,400
+rindo-berry,Rindo Berry,berries,Weakens supereffective Grass-type damage,Shop,400
+roseli-berry,Roseli Berry,berries,Weakens supereffective Fairy-type move damage,Shop,400
+shuca-berry,Shuca Berry,berries,Weakens supereffective Ground-type damage,Shop,400
+sitrus-berry,Sitrus Berry,berries,Restores small amount of HP to itself,Beginning,
+tanga-berry,Tanga Berry,berries,Weakens supereffective Bug-type move damage,Shop,400
+wacan-berry,Wacan Berry,berries,Weakens supereffective Electric-type damage,Shop,400
+yache-berry,Yache Berry,berries,Weakens supereffective Ice-type move damage,Shop,400
+black-belt,Black Belt,hold-items,Boosts the power of the holder's Fighting-type moves,Shop,700
+black-glasses,Black Glasses,hold-items,Boosts the power of the holder's Dark-type moves,Shop,700
+bright-powder,Bright Powder,hold-items,Lowers the accuracy of opposing Pokemon's moves,Beginning,
+charcoal,Charcoal,hold-items,Boosts the power of the holder's Fire-type moves,Shop,700
+choice-scarf,Choice Scarf,hold-items,Boosts the holder's Speed stat but only allows single move use,Beginning,
+dragon-fang,Dragon Fang,hold-items,Boosts the power of the holder's Dragon-type moves,Shop,700
+fairy-feather,Fairy Feather,hold-items,Boosts the power of the holder's Fairy-type moves,Shop,700
+focus-band,Focus Band,hold-items,May endure with 1 HP when hit by knockout move,Beginning,
+focus-sash,Focus Sash,hold-items,Endures with 1 HP if holding full health (once only),Beginning,
+hard-stone,Hard Stone,hold-items,Boosts the power of the holder's Rock-type moves,Shop,700
+kings-rock,King's Rock,hold-items,May cause target to flinch on successful attack,Beginning,
+leftovers,Leftovers,hold-items,Slowly restores the holder's HP,Beginning,
+light-ball,Light Ball,hold-items,Boosts Pikachu's Attack and Sp. Atk stats,Shop,1000
+magnet,Magnet,hold-items,Boosts the power of the holder's Electric-type moves,Shop,700
+mental-herb,Mental Herb,hold-items,Shakes off move-binding effects (once only),Shop,1000
+metal-coat,Metal Coat,hold-items,Boosts the power of the holder's Steel-type moves,Shop,700
+miracle-seed,Miracle Seed,hold-items,Boosts the power of the holder's Grass-type moves,Shop,700
+mystic-water,Mystic Water,hold-items,Boosts the power of the holder's Water-type moves,Shop,700
+never-melt-ice,Never-Melt Ice,hold-items,Boosts the power of the holder's Ice-type moves,Shop,700
+poison-barb,Poison Barb,hold-items,Boosts the power of the holder's Poison-type moves,Shop,700
+quick-claw,Quick Claw,hold-items,Lets holder occasionally unleash move faster,Beginning,
+scope-lens,Scope Lens,hold-items,Boosts the holder's critical-hit ratio,Shop,1000
+sharp-beak,Sharp Beak,hold-items,Boosts the power of the holder's Flying-type moves,Shop,700
+shell-bell,Shell Bell,hold-items,Restores little HP whenever holder inflicts damage,Shop,700
+silk-scarf,Silk Scarf,hold-items,Boosts the power of the holder's Normal-type moves,Shop,700
+silver-powder,Silver Powder,hold-items,Boosts the power of the holder's Bug-type moves,Shop,700
+soft-sand,Soft Sand,hold-items,Boosts the power of the holder's Ground-type moves,Shop,700
+spell-tag,Spell Tag,hold-items,Boosts the power of the holder's Ghost-type moves,Shop,700
+twisted-spoon,Twisted Spoon,hold-items,Boosts the power of the holder's Psychic-type moves,Shop,700
+white-herb,White Herb,hold-items,Restores any lowered stat in battle (once only),Beginning,
+abomasite,Abomasite,mega-stones,Allows Abomasnow to Mega Evolve,Mega Evolution Tutorial,
+absolite,Absolite,mega-stones,Allows Absol to Mega Evolve,Shop,2000
+aerodactylite,Aerodactylite,mega-stones,Allows Aerodactyl to Mega Evolve,Shop,2000
+aggronite,Aggronite,mega-stones,Allows Aggron to Mega Evolve,Mega Evolution Tutorial,
+alakazite,Alakazite,mega-stones,Allows Alakazam to Mega Evolve,Shop,2000
+altarianite,Altarianite,mega-stones,Allows Altaria to Mega Evolve,Shop,2000
+ampharosite,Ampharosite,mega-stones,Allows Ampharos to Mega Evolve,Shop,2000
+audinite,Audinite,mega-stones,Allows Audino to Mega Evolve,Shop,2000
+banettite,Banettite,mega-stones,Allows Banette to Mega Evolve,Shop,2000
+beedrillite,Beedrillite,mega-stones,Allows Beedrill to Mega Evolve,Mega Evolution Tutorial,
+blastoisinite,Blastoisinite,mega-stones,Allows Blastoise to Mega Evolve,Shop,2000
+cameruptite,Cameruptite,mega-stones,Allows Camerupt to Mega Evolve,Shop,2000
+chandelurite,Chandelurite,mega-stones,Allows Chandelure to Mega Evolve,Shop,2000
+charizardite-x,Charizardite X,mega-stones,Allows Charizard to Mega Evolve,Shop,2000
+charizardite-y,Charizardite Y,mega-stones,Allows Charizard to Mega Evolve,Shop,2000
+chesnaughtite,Chesnaughtite,mega-stones,Allows Chesnaught to Mega Evolve,Deposit Chesnaught from Pokemon Legends: Z-A,
+chimechite,Chimechite,mega-stones,Allows Chimecho to Mega Evolve,Shop,2000
+clefablite,Clefablite,mega-stones,Allows Clefable to Mega Evolve,Shop,2000
+crabominite,Crabominite,mega-stones,Allows Crabominable to Mega Evolve,Shop,2000
+delphoxite,Delphoxite,mega-stones,Allows Delphox to Mega Evolve,Deposit Delphox from Pokemon Legends: Z-A,
+dragoninite,Dragoninite,mega-stones,Allows Dragonite to Mega Evolve,Shop,2000
+drampanite,Drampanite,mega-stones,Allows Drampa to Mega Evolve,Shop,2000
+emboarite,Emboarite,mega-stones,Allows Emboar to Mega Evolve,Shop,2000
+excadrite,Excadrite,mega-stones,Allows Excadrill to Mega Evolve,Shop,2000
+feraligite,Feraligite,mega-stones,Allows Feraligatr to Mega Evolve,Shop,2000
+floettite,Floettite,mega-stones,Allows special Floette to Mega Evolve,Deposit Floette Eternal Flower from Pokemon Legends: Z-A,
+froslassite,Froslassite,mega-stones,Allows Froslass to Mega Evolve,Shop,2000
+galladite,Galladite,mega-stones,Allows Gallade to Mega Evolve,Shop,2000
+garchompite,Garchompite,mega-stones,Allows Garchomp to Mega Evolve,Mega Evolution Tutorial,
+gardevoirite,Gardevoirite,mega-stones,Allows Gardevoir to Mega Evolve,Shop,2000
+gengarite,Gengarite,mega-stones,Allows Gengar to Mega Evolve,Shop,2000
+glalitite,Glalitite,mega-stones,Allows Glalie to Mega Evolve,Shop,2000
+glimmoranite,Glimmoranite,mega-stones,Allows Glimmora to Mega Evolve,Shop,2000
+golurkite,Golurkite,mega-stones,Allows Golurk to Mega Evolve,Shop,2000
+greninjite,Greninjite,mega-stones,Allows Greninja to Mega Evolve,Deposit Greninja from Pokemon Legends: Z-A,
+gyaradosite,Gyaradosite,mega-stones,Allows Gyarados to Mega Evolve,Mega Evolution Tutorial,
+hawluchanite,Hawluchanite,mega-stones,Allows Hawlucha to Mega Evolve,Shop,2000
+heracronite,Heracronite,mega-stones,Allows Heracross to Mega Evolve,Mega Evolution Tutorial,
+houndoominite,Houndoominite,mega-stones,Allows Houndoom to Mega Evolve,Shop,2000
+kangaskhanite,Kangaskhanite,mega-stones,Allows Kangaskhan to Mega Evolve,Shop,2000
+lopunnite,Lopunnite,mega-stones,Allows Lopunny to Mega Evolve,Shop,2000
+lucarionite,Lucarionite,mega-stones,Allows Lucario to Mega Evolve,Shop,2000
+manectite,Manectite,mega-stones,Allows Manectric to Mega Evolve,Mega Evolution Tutorial,
+medichamite,Medichamite,mega-stones,Allows Medicham to Mega Evolve,Shop,2000
+meganiumite,Meganiumite,mega-stones,Allows Meganium to Mega Evolve,Shop,2000
+meowsticite,Meowsticite,mega-stones,Allows Meowstic to Mega Evolve,Shop,2000
+pidgeotite,Pidgeotite,mega-stones,Allows Pidgeot to Mega Evolve,Shop,2000
+pinsirite,Pinsirite,mega-stones,Allows Pinsir to Mega Evolve,Shop,2000
+sablenite,Sablenite,mega-stones,Allows Sableye to Mega Evolve,Shop,2000
+scizorite,Scizorite,mega-stones,Allows Scizor to Mega Evolve,Shop,2000
+scovillainite,Scovillainite,mega-stones,Allows Scovillain to Mega Evolve,Shop,2000
+sharpedonite,Sharpedonite,mega-stones,Allows Sharpedo to Mega Evolve,Shop,2000
+skarmorite,Skarmorite,mega-stones,Allows Skarmory to Mega Evolve,Shop,2000
+slowbronite,Slowbronite,mega-stones,Allows Slowbro to Mega Evolve (not Galarian),Shop,2000
+starminite,Starminite,mega-stones,Allows Starmie to Mega Evolve,Shop,2000
+steelixite,Steelixite,mega-stones,Allows Steelix to Mega Evolve,Mega Evolution Tutorial,
+tyranitarite,Tyranitarite,mega-stones,Allows Tyranitar to Mega Evolve,Shop,2000
+venusaurite,Venusaurite,mega-stones,Allows Venusaur to Mega Evolve,Shop,2000
+victreebelite,Victreebelite,mega-stones,Allows Victreebel to Mega Evolve,Shop,2000
+bug-type-affinity-ticket,Bug-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Bug-type Pokemon,Achievements,
+dark-type-affinity-ticket,Dark-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Dark-type Pokemon,Achievements,
+dragon-type-affinity-ticket,Dragon-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Dragon-type Pokemon,Achievements,
+electric-type-affinity-ticket,Electric-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Electric-type Pokemon,Achievements,
+fairy-type-affinity-ticket,Fairy-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Fairy-type Pokemon,Achievements,
+fighting-type-affinity-ticket,Fighting-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Fighting-type Pokemon,Achievements,
+fire-type-affinity-ticket,Fire-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Fire-type Pokemon,Achievements,
+flying-type-affinity-ticket,Flying-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Flying-type Pokemon,Achievements,
+ghost-type-affinity-ticket,Ghost-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Ghost-type Pokemon,Achievements,
+grass-type-affinity-ticket,Grass-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Grass-type Pokemon,Achievements,
+ground-type-affinity-ticket,Ground-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Ground-type Pokemon,Achievements,
+ice-type-affinity-ticket,Ice-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Ice-type Pokemon,Achievements,
+normal-type-affinity-ticket,Normal-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Normal-type Pokemon,Achievements,
+poison-type-affinity-ticket,Poison-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Poison-type Pokemon,Achievements,
+psychic-type-affinity-ticket,Psychic-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Psychic-type Pokemon,Achievements,
+quick-coupon,Quick Coupon,miscellaneous,Reduces wait time in Recruit Ranch,"Missions, Battle Pass, Achievements",
+rock-type-affinity-ticket,Rock-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Rock-type Pokemon,Achievements,
+steel-type-affinity-ticket,Steel-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Steel-type Pokemon,Achievements,
+teammate-ticket,Teammate Ticket,miscellaneous,Recruits a Pokemon at Recruit Ranch,"Missions, Battle Pass, Achievements",
+training-ticket,Training Ticket,miscellaneous,Trains Pokemon without using Victory Points,"Missions, Battle Pass, Achievements",
+water-type-affinity-ticket,Water-Type Affinity Ticket,miscellaneous,Increases likelihood of meeting Water-type Pokemon,Achievements,
