@@ -576,14 +576,14 @@ def calc_damage(
     # Screens / spread reduction in doubles
     spread_mult = 0.75 if (spread and effects.get("spread")) else 1.0
 
-    # Base damage (L50)
+    # Base damage (L50) — per-step flooring per mainline
     L = 50
-    base = (((2 * L / 5 + 2) * bp * atk_stat / def_stat) / 50) + 2
+    base = (((2 * L // 5 + 2) * bp * atk_stat) // def_stat) // 50 + 2
 
-    # Crit
+    # Crit (Gen 6+: 1.5x, not 2.0x)
     crit_chance = 1/24
     if effects.get("crit"): crit_chance = effects["crit"]
-    crit = 2.0 if random.random() < crit_chance else 1.0
+    crit = 1.5 if random.random() < crit_chance else 1.0
 
     # Hex doubles on statused target
     extra = 1.0
